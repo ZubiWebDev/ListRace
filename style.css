@@ -1,0 +1,759 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ............................... header top ...................  */
+
+.header-top {
+  background-color: white;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #e5e5e5;
+}
+.header-top-left {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.selecter-1 {
+  padding: 0 18px;
+  border: none;
+  border-right: 1px solid #f6f8fa;
+}
+
+a .fa-solid {
+  padding: 10px 18px;
+  color: #8a8c8e;
+}
+.header-top-right {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.header-top-right p {
+  padding: 15px;
+  border-right: 1px solid #f6f8fa;
+  color: #8a8c8e;
+}
+
+/* ............................... Navbar ...................  */
+
+.nav-main {
+  background-color: white;
+  width: 100%;
+  position: sticky;
+  padding: 0 70px;
+  top: 0;
+}
+.links {
+  display: flex;
+  justify-content: end;
+  gap: 50px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 1s ease-in;
+}
+.links :hover {
+  color: red;
+}
+.links a {
+  list-style: none;
+  color: #8a8c8e;
+  text-decoration: none;
+}
+.logo {
+  height: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 25px;
+  font-weight: 600;
+}
+span {
+  color: red;
+}
+
+/* 
+....................................................Hero section .............................. */
+
+.hero-container {
+  height: 700px;
+  background-image: url(banner.jpg);
+  background-size: cover;
+  text-align: center;
+}
+
+.hero-top {
+  text-align: center;
+}
+.hero-top h1 {
+  color: white;
+  padding-top: 90px;
+  font-size: 40px;
+  word-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero-top p {
+  color: #ffffff;
+  font-size: 20px;
+  padding-top: 30px;
+}
+
+/* .................................................... search ..................................... */
+.search-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 50px;
+  border-radius: 5px;
+}
+
+.search {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 30px;
+  border-radius: 5px;
+  margin-top: 80px;
+}
+.search-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.search-left h4 {
+  font-size: 20px;
+}
+.search-icon i {
+  font-size: 20px;
+}
+.hero-search input {
+  width: 284px;
+  font-size: 14px;
+  color: #859098;
+  text-transform: capitalize;
+  font-weight: 500;
+  border: none;
+}
+
+.search-btn {
+  background-color: rgb(208, 18, 18);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 150px;
+  height: 62px;
+  margin-left: 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 80px;
+  cursor: pointer;
+}
+.search-btn i {
+  font-size: 20px;
+}
+
+/* ................................................... hero cards ......................... */
+.card {
+  background-color: #ffffff;
+  width: 200px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.card:hover {
+  background-color: rgb(191, 30, 30);
+  color: white;
+}
+.hero-cards-cotainer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: -80px;
+}
+.card p {
+  color: #7b8088;
+}
+.card:hover p {
+  color: white;
+}
+
+.fa-regular,
+.fa-solid,
+.fa-brands {
+  font-size: 36px;
+}
+/* .............................. work .................................. */
+
+.work {
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+.work-content {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  color: #8a8c8e;
+}
+.work-content h4 {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ............................. cards ........................................ */
+
+.card-details {
+  margin: 20px;
+}
+
+.card-1:hover .fa-solid.fa-lightbulb {
+  color: rgb(255, 89, 0);
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  margin: 0 140px;
+  margin-bottom: 80px;
+}
+.icon-container {
+  width: 70px;
+  height: 70px;
+  font-size: 30px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: rgb(219, 221, 222);
+  border-radius: 50%;
+  transition: all 1s ease-in-out;
+  cursor: pointer;
+}
+
+.card-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 42px;
+  gap: 20px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  transition: all 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+.card-1:hover .icon-container {
+  background-color: rgb(255, 255, 255);
+}
+
+.card-1 h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+.card-1 p {
+  text-align: center;
+  color: rgb(130, 130, 125);
+}
+
+.work-button {
+  background: white;
+  width: 86px;
+  height: 35px;
+  border: 1px solid #bfb4b4;
+  cursor: pointer;
+}
+
+.card-1:hover .work-button {
+  color: red;
+}
+
+.card-btn {
+  text-align: center;
+}
+
+.card-1:hover {
+  background-color: rgb(203, 31, 31);
+  color: white;
+}
+
+/* ..............................................Explore......................................... */
+
+.explore {
+  background-color: rgb(248, 250, 251);
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  padding: 50px 50px;
+}
+.explore-content {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  color: #a0a0a4;
+}
+.explore-content h4 {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* 
+................................... exolre cards ........................................ */
+
+img {
+  width: 100%;
+}
+h2 {
+  padding: 20px 0;
+  text-transform: capitalize;
+}
+.explore-card {
+  background-color: rgb(248, 250, 251);
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  padding: 15px 120px;
+}
+.explore-data {
+  padding: 0 10px;
+}
+.explore-card-1 {
+  color: rgb(0, 0, 0);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  transition: all 1s ease;
+}
+.explore-card-1:hover {
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+    rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.para-top {
+  display: flex;
+  justify-content: start;
+  gap: 4px;
+  padding: 20px 0;
+  font-size: 15px;
+}
+.para-top-span {
+  color: rgb(192, 192, 192);
+  border-right: 2px solid rgb(192, 192, 192);
+  padding-right: 10px;
+}
+.para-top button {
+  background-color: #4ca3ef;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 30px;
+  height: 20px;
+}
+.para-top .swim-btn {
+  background-color: #72ef4c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.para-top .tour-btn {
+  background-color: #efbb4c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.para-top .Banglow-btn {
+  background-color: #c94cef;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+}
+.para-top .vintage-btn {
+  background-color: #f38b0d;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 5px;
+}
+.explore-rating {
+  display: flex;
+  margin: 20px 0;
+  gap: 20px;
+}
+
+.explore-rating img {
+  width: 30px;
+  height: 30px;
+}
+.explore-para-price span {
+  border-right: 2px solid rgb(192, 192, 192);
+  padding-right: 10px;
+}
+
+.bottom-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+.bottom-container .close-red {
+  color: red;
+}
+.bottom-container .close-green {
+  color: rgb(8, 225, 62);
+}
+.bottom-container i {
+  padding: 0 20px;
+  font-size: 13px;
+  color: gray;
+}
+
+/* 
+.......................................................Clients................................. */
+
+.clients {
+  background-color: rgb(248, 250, 251);
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  padding: 50px 0;
+}
+.clients-content {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  color: #a0a0a4;
+}
+.clients-content h4 {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+/* 
+............................................. Clients Card ............................................. */
+.clients-container {
+  display: flex;
+  margin-bottom: 100px;
+}
+
+.client-details {
+  width: 20%;
+  padding: 60px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.client-upper {
+  display: flex;
+  column-gap: 20px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.client-details img {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+.rates-star {
+  display: flex;
+  color: yellow;
+}
+.rates-star i {
+  font-size: 15px;
+  padding-top: 5px;
+}
+
+/* ..........................................views............................................. */
+
+.views {
+  background-image: url(view\ background.jpg);
+  background-size: cover;
+  padding: 150px 150px;
+}
+.view {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  letter-spacing: 2px;
+}
+.view h3 {
+  font-size: 50px;
+  font-weight: 500;
+}
+.view-listings {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  color: white;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* ................................................. News and articles ......................... */
+
+.News-articles {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  padding: 40px 0;
+}
+.articles {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  color: #a0a0a4;
+}
+.articles h4 {
+  color: #47474a;
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ................................................. News and articles cards ......................... */
+
+.news-articles-cards {
+  margin-bottom: 100px;
+}
+.articles-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.article-card {
+  width: 300px;
+  box-shadow:
+    rgba(60, 64, 67, 0.3) 0px 1px 1px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 1px 1px;
+  transition: all 0.5s ease;
+}
+.article-card-image {
+  width: 300px;
+}
+.article-card-details {
+  padding: 15px;
+}
+.news-heading {
+  font-size: 15px;
+}
+.paragraph {
+  display: flex;
+  justify-content: space-between;
+  color: #47474a;
+}
+.posted span {
+  color: black;
+  font-size: 15px;
+  text-transform: uppercase;
+  border-right: 1px solid #cbcbd2;
+  padding-right: 10px;
+}
+.news-paragraph {
+  margin-top: 20px;
+  color: #47474a;
+}
+.article-card:hover {
+  box-shadow:
+    rgba(63, 66, 67, 0.5) 0px 1px 4px 0px,
+    rgba(60, 64, 67, 0.7) 0px 2px 10px 2px;
+}
+.article-card:hover .news-heading {
+  cursor: pointer;
+
+  color: red;
+}
+
+/* 
+....................................................subscription............................ */
+
+.sub-container {
+  background: #f8fafb;
+  display: flex;
+  justify-content: center;
+  padding: 100px;
+}
+.subscription-heading {
+  color: #3e3f41;
+  text-align: center;
+  font-size: 25px;
+  text-transform: uppercase;
+}
+.subscription p {
+  color: #7b8088;
+  padding-top: 20px;
+  padding-bottom: 50px;
+  font-size: 21px;
+  font-weight: 500;
+  margin-top: 20px;
+}
+input {
+  width: 450px;
+  height: 60px;
+  padding-left: 30px;
+  font-size: 16px;
+  color: #a5adb3;
+  border: none;
+  border-radius: 3px;
+  transition: 0.3s linear;
+}
+.subscription-btn {
+  background-color: rgb(203, 31, 31);
+  color: white;
+  position: absolute;
+  width: 180px;
+  height: 60px;
+  font-size: 17px;
+  border: none;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(215, 37, 14);
+}
+
+.search-box :hover {
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+/* ............................................navbar....................................... */
+
+.nav-bottom {
+  background-color: white;
+  width: 100%;
+  position: fixed;
+  padding: 20px 70px;
+}
+.links-bottom {
+  display: flex;
+  justify-content: end;
+  gap: 50px;
+}
+.links-bottom a {
+  list-style: none;
+  color: #8a8c8e;
+  text-decoration: none;
+}
+.logo-bottom {
+  font-size: 25px;
+  font-weight: 600;
+}
+span {
+  color: red;
+}
+
+/* .........................................bottom nav............................................. */
+
+.bottom-nav {
+  margin: 20px 100px;
+}
+.logo-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.links-bottom {
+  display: flex;
+  gap: 50px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 1s ease-in;
+}
+.links-bottom :hover {
+  color: red;
+}
+
+.links-bottom li {
+  list-style: none;
+}
+
+.links-bottom a {
+  color: #8a8c8e;
+  text-decoration: none;
+}
+
+span {
+  color: red;
+}
+.bottom-nav hr {
+  border-color: 1px solid #8a8c8e;
+  margin-top: 50px;
+}
+
+/* ...................................................copyright ............................... */
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 100px;
+}
+.copyright-right {
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+}
+.copyright-left p {
+  color: #a5adb3;
+}
+.copyright-right p {
+  color: #a5adb3;
+  padding-top: 10px;
+}
+.social-media {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.social-media i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #a5adb3;
+  background-color: #e6ecf5;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+.social-media i:hover {
+  background-color: red;
+  color: white;
+}
